@@ -1,5 +1,63 @@
 # CS 300 Data Structures and Algorithms
 
+## Course Advising Application
+
+A C++ command-line application developed to help academic advisors efficiently manage, search, and retrieve course information and prerequisites.
+
+## Technologies Used
+
+- C++
+- Visual Studio
+- Git and GitHub
+- Binary Search Trees (BST)
+- Object-Oriented Programming
+
+## Key Features
+
+- Imports course information from CSV files.
+- Stores course records using a binary search tree.
+- Displays courses in alphanumeric order using in-order traversal.
+- Searches for individual courses and their prerequisites.
+- Validates input and detects duplicate course records.
+- Detects missing prerequisite references.
+- Preserves existing course data when a new file fails validation.
+- Implements dynamic memory management and recursive tree operations.
+
+## Technical Skills Demonstrated
+
+- Data structures and algorithms
+- Recursive algorithms
+- File processing and input validation
+- Error handling and debugging
+- Runtime complexity analysis
+- Software reliability and maintainability
+
+## How to Build and Run
+
+Compile ProjectTwo.cpp using a C++11 or newer compiler:
+
+```bash
+g++ -std=c++11 ProjectTwo.cpp -o advising
+./advising
+```
+
+The application provides an interactive menu for loading course data, displaying sorted courses, and retrieving course information.
+
+## Future Improvements
+
+- Implement a self-balancing binary search tree.
+- Expand automated test coverage.
+- Improve CSV parsing capabilities.
+
+## Author
+
+Helal Sobh
+Bachelor of Science in Computer Science
+Southern New Hampshire University
+Expected Graduation: April 2027
+
+---
+
 ## Portfolio Reflection
 
 ### What was the problem you were solving in the projects for this course?
